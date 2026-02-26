@@ -6,3 +6,9 @@
 [2026-02-23T07:57:16.3701844] INVALID OPERATION ARG: ":::" - MalformedBookEntryException: Operation argument looks like a record but is not in title:author:isbn:copies format.
 [2026-02-23T07:58:14.5463742] INVALID OPERATION ARG: "Book:author:bc" - MalformedBookEntryException: Operation argument looks like a record but is not in title:author:isbn:copies format.
 [2026-02-23T07:59:52.5674765] RUNTIME ERROR - DuplicateISBNException: More than one book found with ISBN: 9780134685991
+[2026-02-26T10:24:31.0861129] RUNTIME ERROR - DuplicateISBNException: More than one book found with ISBN: 9780134685991
+[2026-02-26T10:54:58.300502] RUNTIME ERROR - DuplicateISBNException: More than one book found with ISBN: 9780134685991
+[2026-02-26T10:58:53.9364608] INVALID OPERATION ARG: "Book:Author:ABC1234567890:2" - InvalidISBNException: ISBN must be exactly 13 digits and contain only numeric characters.
+[2026-02-26T11:11:09.6744341] INVALID OPERATION ARG: "Book:Author:9781234567890:-5" - MalformedBookEntryException: Copies must be an integer and greater than zero.
+[2026-02-26T11:13:18.5491671] INVALID OPERATION ARG: ":::" - MalformedBookEntryException: Operation argument looks like a record but is not in title:author:isbn:copies format.
+[2026-02-26T11:20:13.2131806] RUNTIME ERROR - DuplicateISBNException: More than one book found with ISBN: 9780134685991
